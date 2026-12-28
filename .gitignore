@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+video-check-reports/
+private-tests/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.env
+.env

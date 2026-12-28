@@ -1,0 +1,51 @@
+{
+  "version": "0.2.0",
+  "file": "good.mp4",
+  "profile": "vertical",
+  "findings": [
+    {
+      "severity": "warn",
+      "check": "duplicate_dialogue",
+      "message": "Repeated phrase candidate at 0.00s and 1.00s; confirm intentional repetition/ASR errors.",
+      "first_start_sec": 0.0,
+      "second_start_sec": 1.0,
+      "second_end_sec": 1.8
+    }
+  ],
+  "streams": [
+    {
+      "type": "video",
+      "index": 0,
+      "codec": "h264",
+      "width": 720,
+      "height": 1280,
+      "fps": 24.0,
+      "rotation": 0.0,
+      "pixel_format": "yuv420p"
+    },
+    {
+      "type": "audio",
+      "index": 1,
+      "codec": "aac",
+      "sample_rate": 48000.0,
+      "channels": 1.0
+    }
+  ],
+  "audio": [
+    {
+      "index": 1,
+      "samples": 96000,
+      "peak_dbfs": -21.76,
+      "rms_dbfs": -34.58,
+      "near_full_scale_samples": 0,
+      "at_or_above_full_scale_samples": 0
+    }
+  ],
+  "manual_review": [
+    "Watch the complete export with sound, especially cuts and speaker assignments.",
+    "Check lip-sync, delivery, mouth movement, continuity and visible AI artifacts manually; this tool cannot establish them."
+  ],
+  "duration_sec": 2.0,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "result": "REVIEW"
+}
